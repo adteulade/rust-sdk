@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 import { createFlightInstrumentsModule } from "./modules/flight-instruments";
 import { createFuelPipsModule } from "./modules/fuel-pips";

@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 /** Backlit status chip: a small tag and a label. The style is one of off, nominal, caution, or warning. */
 export interface Chip {

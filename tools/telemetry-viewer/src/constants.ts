@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 export const LS_KEY = "telemetry-address";
 export const DEFAULT_ADDRESS = "127.0.0.1:2942";

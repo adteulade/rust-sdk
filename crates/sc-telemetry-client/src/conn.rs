@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 //! Dialling the game's client-hosted gRPC server.
 

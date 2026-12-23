@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 import uPlot from "uplot";
 import type { FrameSource } from "../../stores/frame-source";

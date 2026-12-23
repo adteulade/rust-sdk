@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 //! The telemetry passphrase and the interceptor that sends it as `authorization: Bearer <passphrase>`.
 

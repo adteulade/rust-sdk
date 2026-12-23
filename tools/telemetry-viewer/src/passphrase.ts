@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 import { LS_PASSPHRASE_KEY, MAX_PASSPHRASE_LENGTH } from "./constants";
 

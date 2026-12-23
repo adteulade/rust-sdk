@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 import "@fontsource/saira-condensed/400.css";
 import "@fontsource/saira-condensed/500.css";

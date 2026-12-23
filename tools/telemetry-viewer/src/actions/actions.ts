@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 import { invoke } from "@tauri-apps/api/core";
 import { telemetryStore } from "../stores/telemetry";

@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 /**
  * Notices the viewer derives by comparing frames, such as a completed objective or a CrimeStat change.

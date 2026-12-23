@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 import { iconFor, labelFor, colorFor, clockStr } from "./dashboard/event-meta";
 import type { FrameSource } from "./stores/frame-source";

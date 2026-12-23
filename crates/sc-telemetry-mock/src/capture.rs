@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 //! Capture files: varint-length-delimited `TelemetryStreamResponse` records, no header and no timestamps.
 

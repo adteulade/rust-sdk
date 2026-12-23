@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 use sc_telemetry_proto::v1::{TelemetryStreamResponse, TriggerGameActionStatus};
 

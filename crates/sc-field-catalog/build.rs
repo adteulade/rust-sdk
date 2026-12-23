@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 //! Generates `$OUT_DIR/catalog.rs` from `fields.toml`, type-checking every `path` against the `.proto` schema.
 

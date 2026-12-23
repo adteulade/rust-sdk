@@ -2,7 +2,7 @@
 
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 mod catalog;
 mod grpc;

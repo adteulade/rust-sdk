@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 export interface Availability { enabled: boolean; active: boolean; }
 export interface Gauge { current: number; max: number; }

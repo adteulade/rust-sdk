@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 // Display text for telemetry values comes from the StarDeck field catalog (fields.toml),
 // formatted in Rust by crates/sc-field-catalog. The Stream Deck keys use the same formatter,

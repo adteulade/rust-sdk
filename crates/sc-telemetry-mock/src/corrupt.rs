@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 //! Corrupts encoded `TelemetryStream` messages below tonic, where the shared codec cannot reach.
 

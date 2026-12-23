@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 //! Display formatting. Rule order is load-bearing: sentinel, transform, deadband, summarize, precision.
 //! A key then swaps a word for its `short` form.

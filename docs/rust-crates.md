@@ -209,9 +209,6 @@ if let Some(link) = link {
   yourself.
 - To hold an action, give `Some(milliseconds)`. Only actions with
   `holdable` set accept a hold. The game limits a hold to 10 seconds.
-- The licence allows only actions that the player deliberately starts,
-  for example with a button. Never trigger an action from telemetry
-  alone. See section 4 of [LICENSE](../LICENSE).
 
 ### Errors
 

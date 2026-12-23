@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 import type { TelemetryFrame } from "../types";
 import type { ConnectionStatus, HistoryView } from "./telemetry";

@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 import { iconFor, labelFor, colorFor } from "./event-meta";
 import { telemetryStore } from "../stores/telemetry";

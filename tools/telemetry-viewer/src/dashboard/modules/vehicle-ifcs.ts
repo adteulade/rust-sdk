@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 import { createPanel, type PanelHandle, type PanelCallbacks } from "../panel";
 import { createStatusGrid } from "../widgets/status-grid";

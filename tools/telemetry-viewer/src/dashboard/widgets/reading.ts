@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 /** Vertical reading cell -- small label on top, large value below. */
 export function makeReading(label: string): { cell: HTMLElement; value: HTMLElement } {

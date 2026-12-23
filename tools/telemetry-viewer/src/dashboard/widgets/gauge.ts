@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: Cloud Imperium Games
 //
-// SPDX-License-Identifier: LicenseRef-StarCitizen-Developer-Terms
+
 
 import { createSparkline, type Sparkline } from "./sparkline";
 import type { FrameSource } from "../../stores/frame-source";
